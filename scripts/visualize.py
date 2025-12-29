@@ -16,7 +16,7 @@ Usage:
     python3 visualize.py -i <inputfile> -o <outputfile> [-f <threshold_frequency>] [-d <min_depth>] [-D <max_depth>]
 """
 
-__author__ = "Dennis Scheper (373689)"
+__author__ = "Jamie Scheper (373689)"
 __date__ = "06-04-2023"
 __status__ = "Production"
 __version__ = "v1.0"
