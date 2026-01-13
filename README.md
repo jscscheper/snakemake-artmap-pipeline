@@ -77,8 +77,8 @@ A visual representation of our pipeline is shown in the following DAG. It consis
 Clone this repository and go to the source directory.
 
 ```{bash}
-git clone https://github.com/djscheper/dataprocessing.git
-cd dataprocessing/final-assignment
+git clone https://github.com/jscscheper/dataprocessing.git
+cd dataprocessing
 ```
 
 **Step 2: Installing Conda**
@@ -87,7 +87,7 @@ This pipeline uses Conda for its package management. Please follow the instructi
 
 **Step 3: Installing Packages**
 
-To install all necessary packages, create a conda environment and install the packages provided in `env.yaml`:
+To install all necessary packages, create a conda environment and install the packages provided in `environment.yaml`:
 
 ```{bash}
 conda env create -f environment.yaml
@@ -155,8 +155,13 @@ python3 visualize.py -i <inputfile> -o <outputfile> [-f <threshold_frequency>] [
 
 where `-i` represents the input file, `-o` the output file, `-f` the frequency threshold (optional and standard is 60), the `-d` the minimum depth (optional and standard is 10) and `-D` the maximum depth (optional and standard is 100).
 
+## Sources
+- Original artMAP pipeline: [RihaLab/artMAP][artmap]
+- seqtk library: [lh3/seqtk](https://github.com/lh3/seqtk)
+- Reference genome and SNP databases: as specified in the original artMAP publication
+
 ## Contact
-If any issue or question remains, please contact us at [d.j.scheper@st.hanze.nl](mailto:d.j.scheper@st.hanze.nl)
+If any issue or question remains, please contact me at [jscscheper@gmail.com](mailto:jscscheper@gmail.com)
 
 [artmap]:https://github.com/RihaLab/artMAP/tree/master
 [conda-install]: https://conda.io/projects/conda/en/latest/user-guide/install/index.html
